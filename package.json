@@ -1,0 +1,14 @@
+{
+  "name": "food-waste-app",
+  "version": "1.0.0",
+  "description": "An AI-powered food waste reduction dashboard.",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron ."
+  },
+  "author": "RUNTIME REBELS",
+  "license": "MIT",
+  "devDependencies": {
+    "electron": "^25.0.0"
+  }
+}
